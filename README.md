@@ -1,6 +1,3 @@
-
-
-
 <h1 align="center">Samuel</h1>
 
 <p align="center">
@@ -22,7 +19,19 @@
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,py,c,js,html,css,mysql,postgres,docker,git,github,linux,arch,vscode&theme=dark&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,py,c,rust,js,html,css,mysql,postgres,docker,git,github,linux,arch,vscode&theme=dark&perline=9" alt="Tech Stack" />
+</p>
+
+<h3 align="center">Projetos</h3>
+
+<p align="center">
+  <a href="https://github.com/enzzoh/SweiVideoTool">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=enzzoh&repo=SweiVideoTool&theme=tokyonight&hide_border=true" alt="SweiVideoTool" />
+  </a>
+</p>
+
+<p align="center">
+  <b>SweiVideoTool</b>: app de terminal em Rust para baixar, comprimir e converter vídeo, áudio e PDF (yt-dlp + ffmpeg)
 </p>
 
 <p align="center">
